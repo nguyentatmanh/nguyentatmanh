@@ -111,6 +111,7 @@ My goal is to grow as a **Backend & AI Engineer**, with a focus on clean code, r
 ## 🤝 Let's connect
 
 - **Gmail:** [nguyentathuy2005@gmail.com](mailto:nguyentathuy2005@gmail.com)
+- **Gmail:** [tatmanh19905@gmail.com](mailto:tatmanh19905@gmail.com)
 - **iCloud:** [nguyenmanh2005hyhy@icloud.com](mailto:nguyenmanh2005hyhy@icloud.com)
 - **Phone / Zalo:** 0384 222 614
 - **Facebook:** [Nguyễn Tất Mạnh](https://www.facebook.com/nguyentatmanh199)
